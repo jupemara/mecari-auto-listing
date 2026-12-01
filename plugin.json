@@ -4,5 +4,9 @@
   "description": "商品写真とメモからメルカリ(jp.mercari.com)の下書きをワンショットで作成するスキル. 普段のChromeとAntigravity標準の/browserだけで完結します.",
   "version": "0.1.0",
   "author": "jupemara",
-  "repository": "https://github.com/jupemara/mecari-auto-listing"
+  "repository": "https://github.com/jupemara/mecari-auto-listing",
+  "suggestedPrompts": [
+    "/browser /mercari-auto-listing SONY WH-1000XM6, 未使用に近い",
+    "/browser /mercari-auto-listing FIIO DM13 BT ( DM15 ではないのでお気をつけくださいって入れといて), 新品未開封"
+  ]
 }
