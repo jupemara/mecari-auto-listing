@@ -16,7 +16,7 @@ agy plugin install https://github.com/jupemara/mecari-auto-listing
 
 ## 使い方
 
-チャット UI で `/browser` を先頭に付けて呼び出します. 商品写真を添付し, 商品名やメモを添えてください.
+`/browser` を先頭に付けて呼び出します. 商品写真を添付し, 商品名やメモを添えてください.
 
 ```text
 /browser /mercari-auto-listing <商品名とメモ>
