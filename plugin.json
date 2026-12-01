@@ -4,10 +4,5 @@
   "description": "商品写真とメモからメルカリ(jp.mercari.com)の下書きをワンショットで作成するスキル. 普段のChromeとAntigravity標準の/browserだけで完結します.",
   "version": "0.1.0",
   "author": "jupemara",
-  "repository": "https://github.com/jupemara/mecari-auto-listing",
-  "suggestedPrompts": [
-    "/browser /mercari-auto-listing この写真の商品を下書き作成して",
-    "/browser mercari-auto-listing で相場を調べて出品下書きを作って",
-    "/browser /mercari-auto-listing 新品未使用のガジェットを公式画像付きで下書きにして"
-  ]
+  "repository": "https://github.com/jupemara/mecari-auto-listing"
 }
