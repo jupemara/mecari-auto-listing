@@ -1,7 +1,6 @@
 # mercari-auto-listing
 
 商品写真とメモからメルカリ (https://jp.mercari.com) の出品下書きをワンショットで作成する Google Antigravity (agy) 用プラグインです.
-
 外部プラグインや MCP サーバのセットアップは不要で, 普段使っている Google Chrome と Antigravity 標準の `/browser` 機能のみで動作します.
 
 ## インストール
